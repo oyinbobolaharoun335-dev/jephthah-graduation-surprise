@@ -1,0 +1,277 @@
+
+/* =================================
+   1. GENERAL WEBSITE SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Gold colour theme */
+:root {
+    --gold: #d4af37;
+    --light-gold: #f9e29b;
+    --dark: #080808;
+}
+
+/* =================================
+   2. MAIN CONTAINER
+================================= */
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    position: relative;
+}
+
+/* =================================
+   3. WELCOME SCREEN
+================================= */
+
+
+.countdown-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #252014 0%, #111 45%, #050505 100%);
+    padding: 20px;
+}
+
+.countdown-content {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    color: white;
+    padding: 35px 20px;
+}
+
+.countdown-content h1 {
+    color: #D4AF37;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 6vw, 4rem);
+    margin: 25px 0;
+}
+
+.countdown-content h2 {
+    color: #D4AF37;
+    letter-spacing: 3px;
+    margin: 40px 0 25px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    background: #101010;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    min-width: 110px;
+    padding: 22px 15px;
+    box-shadow: 0 0 20px rgba(212,175,55,0.18);
+}
+
+.time-box span {
+    display: block;
+    color: #F9E29B;
+    font-size: 2.7rem;
+    font-weight: bold;
+}
+
+.time-box small {
+    color: white;
+}
+
+.unlock-message {
+    color: #D4AF37;
+    margin-top: 35px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.horizon-quote {
+    color: #F9E29B;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+@media (max-width: 500px) {
+    .time-box {
+        min-width: 75px;
+        padding: 15px 10px;
+    }
+
+    .time-box span {
+        font-size: 1.8rem;
+    }
+}
+
+.welcome-screen {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    animation: fadeIn 2s ease;
+}
+
+.small-heading {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.welcome-screen h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 7vw, 75px);
+    color: var(--light-gold);
+    margin-bottom: 25px;
+    text-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+}
+
+.welcome-text {
+    color: #c4c4c4;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* =================================
+   4. SURPRISE BUTTON
+================================= */
+
+button {
+    background: linear-gradient(
+        135deg,
+        #f9e29b,
+        #b8860b
+    );
+
+    color: #080808;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.6);
+}
+
+/* =================================
+   5. GRADUATION MESSAGE SCREEN
+================================= */
+
+.message-screen {
+    display: none;
+    text-align: center;
+    max-width: 850px;
+    width: 100%;
+    animation: fadeIn 2s ease;
+}
+
+.message-screen h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 6vw, 65px);
+    color: var(--light-gold);
+    margin-bottom: 15px;
+}
+
+.message-screen h2 {
+    font-size: clamp(17px, 4vw, 27px);
+    color: #ffffff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.graduate-title {
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   6. HEARTFELT MESSAGE BOX
+================================= */
+
+.message-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 20px;
+    padding: 35px;
+    line-height: 2;
+    color: #dddddd;
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.08);
+}
+
+.message-box p {
+    margin-bottom: 20px;
+}
+
+.message-box h3 {
+    color: var(--light-gold);
+    font-family: 'Cinzel', serif;
+    margin: 25px 0;
+    font-size: 20px;
+}
+
+/* =================================
+   7. ANIMATIONS
+================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   8. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .message-box {
+        padding: 22px;
+    }
+
+    .message-box p {
+        font-size: 14px;
+    }
+
+    .small-heading {
+        letter-spacing: 3px;
+    }
+
+    .message-screen h2 {
+        letter-spacing: 1px;
+    }
+}
