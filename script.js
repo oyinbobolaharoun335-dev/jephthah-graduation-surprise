@@ -129,6 +129,3 @@ surpriseBtn.addEventListener("click", function() {
     });
 
 });
-
-
-const countdownInterval = setInterval(updateCountdown, 1000);
